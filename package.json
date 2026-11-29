@@ -1,6 +1,6 @@
 {
   "name": "foodfight",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "main": "index.ts",
   "scripts": {
     "start": "expo start",
@@ -10,17 +10,18 @@
     "lint": "eslint . --max-warnings=0",
     "prepare": "husky",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "verify:android-bundle": "node scripts/verify-android-bundle.mjs"
   },
   "dependencies": {
     "@expo-google-fonts/fredoka": "^0.4.1",
     "@react-native-async-storage/async-storage": "2.2.0",
     "@shopify/react-native-skia": "2.14.0",
-    "expo": "57.0.33",
+    "expo": "57.0.34",
     "expo-font": "~57.0.4",
     "expo-linear-gradient": "~57.0.2",
     "expo-screen-orientation": "~57.0.3",
-    "expo-splash-screen": "~57.0.11",
+    "expo-splash-screen": "~57.0.12",
     "expo-status-bar": "~57.0.1",
     "react": "19.2.3",
     "react-native": "0.86.3",
