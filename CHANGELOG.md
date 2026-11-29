@@ -15,6 +15,10 @@ This project has **two version tracks**, because it changed identity partway thr
 
 ## [Unreleased]
 
+No unreleased changes.
+
+## [0.0.6] — 2026-11-29 — _released_
+
 ### Added
 
 - Add a source-level Worklets regression test and a post-export Hermes bundle verifier for unsafe `GAME_CONSTANTS` default parameters.
@@ -22,8 +26,12 @@ This project has **two version tracks**, because it changed identity partway thr
 
 ### Changed
 
-- Bump the application version to `0.0.6` for the next release cycle.
+- Set the application version to `0.0.6`.
 - Align `expo-splash-screen` with the Expo SDK 57 patch required by Expo Doctor and CI.
+
+### Fixed
+
+- Prevent the Android Worklets closure regression from returning by guarding every worklet function parameter that depends on `GAME_CONSTANTS`.
 
 ## [0.0.5] — 2026-11-22 — _released_
 

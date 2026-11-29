@@ -43,7 +43,7 @@ Operational records for shipped and in-progress versions live in [`releases/`](.
 | Release record | Status |
 |---|---|
 | [v0.0.5 release record](./releases/2026-11-22-foodfight-v005.md) | Released |
-| [v0.0.6 release record](./releases/2026-11-22-foodfight-v006.md) | In development |
+| [v0.0.6 release record](./releases/2026-11-22-foodfight-v006.md) | Released 2026-11-29 |
 
 | Spec | Subject |
 |---|---|
